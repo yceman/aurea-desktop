@@ -1,2 +1,2 @@
 # aurea-desktop
-Flutter Desktop Design Environment
+🧭 Flutter Desktop Design Environment.  
